@@ -1,12 +1,11 @@
 {
-  "builtAt": "2026-12-17T10:33:52.479Z",
+  "builtAt": "2026-12-17T12:42:25.526Z",
   "repo": "asicomando/pevek-eklentileri",
   "sites": 2,
-  "bundles": 1,
+  "bundles": 0,
   "cloudstreamModules": [
     "CANLIDIZI",
-    "Hdfilmkedisi",
-    "YENIFILMDIZISITESIPaket"
+    "Hdfilmkedisi"
   ],
   "nuvioProviders": 2,
   "errors": []
