@@ -1,0 +1,51 @@
+{
+  "name": "Pêvek Eklentilerim",
+  "version": "2026.12.17",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "asicomando",
+  "scrapers": [
+    {
+      "id": "canlidizi14org",
+      "name": "CANLİ DİZİ",
+      "description": "canlidizi14.org — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "asicomando",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/canlidizi14org.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=canlidizi14.org&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "canlidizi14org2",
+      "name": "hdfilmkedisi",
+      "description": "hdfilmkedisi.com — Pêvek ile üretildi",
+      "version": "12.0.2",
+      "author": "asicomando",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/canlidizi14org2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmkedisi.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
