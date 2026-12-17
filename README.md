@@ -13,7 +13,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - canlidizi(Beyzo) — https://www.canlidizi14.org
 - Canlı BG kanalları(Beyzo) — https://www.seirsanduk.com
 - Canlı tv(teleon)(Beyzo) — https://vipotv.com
-- CineHD — https://cinehd.biz
+- CineHD(Beyzo) — https://cinehd.biz
 - FilmMakinesi — https://filmmakinesi.to
 - filmmodu.cafe — https://filmmodu.cafe
 - filmmodu.cc — https://filmmodu.cc

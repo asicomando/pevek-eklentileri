@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "cinehd",
-  "name": "CineHD",
+  "name": "CineHD(Beyzo)",
   "mainUrl": "https://cinehd.biz",
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search/{query}",
