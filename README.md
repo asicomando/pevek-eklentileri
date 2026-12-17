@@ -14,5 +14,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - hdfilmkedisi — https://hdfilmkedisi.com
 
 ## Paketler
-- hdfilmkedisi: canlidizi14org2
 - YENİ FİLM&DİZİ SİTESİ: canlidizi14org
