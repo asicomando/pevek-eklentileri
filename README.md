@@ -12,6 +12,3 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Siteler (2)
 - CANLİ DİZİ — https://www.canlidizi14.org
 - hdfilmkedisi — https://hdfilmkedisi.com
-
-## Paketler
-- YENİ FİLM&DİZİ SİTESİ: canlidizi14org
