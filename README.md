@@ -14,5 +14,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/asicomando
 - **hdfilmkedisi** — https://hdfilmkedisi.com
 
 ## Paketler
-- **hdfilmkedisi**: canlidizi14org2
 - **YENİ FİLM&DİZİ SİTESİ**: canlidizi14org
