@@ -6,9 +6,9 @@
   "scrapers": [
     {
       "id": "canlidizi14org",
-      "name": "CANLİ DİZİ",
+      "name": "canlidizi(yeni çıkan)",
       "description": "canlidizi14.org — Pêvek ile üretildi",
-      "version": "12.0.5",
+      "version": "12.0.6",
       "author": "asicomando",
       "supportedTypes": [
         "tv"
@@ -40,6 +40,225 @@
       "logo": "https://www.google.com/s2/favicons?domain=hdfilmkedisi.com&sz=128",
       "contentLanguage": [
         "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cinehd",
+      "name": "CineHD",
+      "description": "cinehd.biz — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "asicomando",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cinehd.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=cinehd.biz&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmmakinesi",
+      "name": "FilmMakinesi",
+      "description": "filmmakinesi.to — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "asicomando",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmmakinesi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmmoducafe",
+      "name": "filmmodu.cafe",
+      "description": "filmmodu.cafe — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "asicomando",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmmoducafe.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmodu.cafe&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmmoducc",
+      "name": "filmmodu.cc",
+      "description": "filmmodu.cc — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "asicomando",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmmoducc.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmodu.cc&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "fullhdfilmizlesene",
+      "name": "FullHDFilmizlesene",
+      "description": "fullhdfilmizlesene.now — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "asicomando",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fullhdfilmizlesene.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "seirsanduk",
+      "name": "GledaiTv Bg",
+      "description": "gledaitv.live — Pêvek ile üretildi",
+      "version": "12.0.3",
+      "author": "asicomando",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/seirsanduk.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=gledaitv.live&sz=128",
+      "contentLanguage": [
+        "bg"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "sezonlukdizicc",
+      "name": "sezonlukdizi.cc",
+      "description": "sezonlukdizi.cc — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "asicomando",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/sezonlukdizicc.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "turkish123",
+      "name": "Turkish123",
+      "description": "a.turkish123.pw — Pêvek ile üretildi",
+      "version": "12.0.3",
+      "author": "asicomando",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/turkish123.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=a.turkish123.pw&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "turkish1232",
+      "name": "Canlı tv(teleon)",
+      "description": "vipotv.com — Pêvek ile üretildi",
+      "version": "12.0.2",
+      "author": "asicomando",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/turkish1232.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=vipotv.com&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "vipotv",
+      "name": "Canlı BG kanalları",
+      "description": "seirsanduk.com — Pêvek ile üretildi",
+      "version": "12.0.2",
+      "author": "asicomando",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vipotv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=seirsanduk.com&sz=128",
+      "contentLanguage": [
+        "en"
       ],
       "formats": [
         "m3u8",

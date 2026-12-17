@@ -1,12 +1,22 @@
 {
-  "builtAt": "2026-12-17T12:42:25.526Z",
+  "builtAt": "2026-12-17T16:22:02.016Z",
   "repo": "asicomando/pevek-eklentileri",
-  "sites": 2,
+  "sites": 12,
   "bundles": 0,
   "cloudstreamModules": [
-    "CANLIDIZI",
-    "Hdfilmkedisi"
+    "CanlidiziYeniCikan",
+    "Hdfilmkedisi",
+    "CineHD",
+    "FilmMakinesi",
+    "FilmmoduCafe",
+    "FilmmoduCc",
+    "FullHDFilmizlesene",
+    "GledaiTvBg",
+    "SezonlukdiziCc",
+    "Turkish123",
+    "CanliTvTeleon",
+    "CanliBGKanallari"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 12,
   "errors": []
 }
