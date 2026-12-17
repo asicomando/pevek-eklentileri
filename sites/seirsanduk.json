@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "seirsanduk",
-  "name": "GledaiTv Bg",
+  "name": "GledaiTv Bg(Beyzo)",
   "mainUrl": "https://www.gledaitv.live",
   "lang": "bg",
   "types": ["Movie", "TvSeries", "Live"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/category/detski || {mainUrl}/category/muzikalni || {mainUrl}/category/nauka || {mainUrl}/category/nacionalni || {mainUrl}/category/obshti || {mainUrl}/category/sport || {mainUrl}/category/filmi",
