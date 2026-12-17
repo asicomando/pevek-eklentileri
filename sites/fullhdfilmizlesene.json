@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "fullhdfilmizlesene",
-  "name": "FullHDFilmizlesene",
+  "name": "FullHDFilmizlesene(Beyzo)",
   "mainUrl": "https://www.fullhdfilmizlesene.now",
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama/{query}",

@@ -17,7 +17,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - FilmMakinesi(Beyzo) — https://filmmakinesi.to
 - filmmodu.cafe(Beyzo) — https://filmmodu.cafe
 - filmmodu.cc(Beyzo) — https://filmmodu.cc
-- FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
+- FullHDFilmizlesene(Beyzo) — https://www.fullhdfilmizlesene.now
 - GledaiTv Bg — https://www.gledaitv.live
 - hdfilmkedisi — https://hdfilmkedisi.com
 - sezonlukdizi.cc — https://sezonlukdizi.cc
