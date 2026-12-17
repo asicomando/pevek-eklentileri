@@ -1,1 +1,63 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=canlidizi14.org&sz=128",
+        "fileHash": "sha256-0a5a8ce2fd39fe6edb7c7bcac29f4ec39a1849dace46f157f49c74b281eb9c7a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
+        "fileSize": 132481,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "asicomando"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12005,
+        "internalName": "CANLIDIZI",
+        "description": "CANL\u0130 D\u0130Z\u0130 (canlidizi14.org) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/CANLIDIZI.cs3",
+        "name": "CANLIDIZI"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmkedisi.com&sz=128",
+        "fileHash": "sha256-4e81c0f72dccd37a240afe610280381f4245a1b2699de40b8507c49bca48844b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
+        "fileSize": 132762,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "asicomando"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12002,
+        "internalName": "Hdfilmkedisi",
+        "description": "hdfilmkedisi (hdfilmkedisi.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/Hdfilmkedisi.cs3",
+        "name": "Hdfilmkedisi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=canlidizi14.org&sz=128",
+        "fileHash": "sha256-34fb30d68ffa5493703c65fa1d208e98bbd294b539f613b590f1c58415f8b98e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
+        "fileSize": 132623,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "asicomando"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "YENIFILMDIZISITESIPaket",
+        "description": "1 siteli paket: CANL\u0130 D\u0130Z\u0130",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/YENIFILMDIZISITESIPaket.cs3",
+        "name": "YENIFILMDIZISITESIPaket"
+    }
+]
