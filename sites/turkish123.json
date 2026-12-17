@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "turkish123",
-  "name": "Turkish123",
+  "name": "Turkish123(Beyzo)",
   "mainUrl": "https://a.turkish123.pw",
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "https://turkish123.pro?s={query}",
