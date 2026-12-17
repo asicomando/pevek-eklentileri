@@ -9,6 +9,16 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (2)
-- CANLİ DİZİ — https://www.canlidizi14.org
+## Siteler (12)
+- canlidizi(yeni çıkan) — https://www.canlidizi14.org
+- Canlı BG kanalları — https://www.seirsanduk.com
+- Canlı tv(teleon) — https://vipotv.com
+- CineHD — https://cinehd.biz
+- FilmMakinesi — https://filmmakinesi.to
+- filmmodu.cafe — https://filmmodu.cafe
+- filmmodu.cc — https://filmmodu.cc
+- FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
+- GledaiTv Bg — https://www.gledaitv.live
 - hdfilmkedisi — https://hdfilmkedisi.com
+- sezonlukdizi.cc — https://sezonlukdizi.cc
+- Turkish123 — https://a.turkish123.pw
