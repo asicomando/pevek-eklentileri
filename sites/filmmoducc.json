@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "filmmoducc",
-  "name": "filmmodu.cc",
+  "name": "filmmodu.cc(Beyzo)",
   "mainUrl": "https://filmmodu.cc",
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/yabanci-dizi-izle-hd || {mainUrl}/populer-filmler || {mainUrl}/yabanci-filmler-izle-hd || {mainUrl}/yeni-filmler",
