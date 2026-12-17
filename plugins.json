@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=seirsanduk.com&sz=128",
-        "fileHash": "sha256-a99aec9ae4bc463039f137b33e1e756798da81f0bebd028aedec2e205c30de2a",
+        "fileHash": "sha256-4bf7c54e8ebc1a04674b18d225ebd67d9a0ff750d5a20ad05b91e314fb03bd7b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132870,
+        "fileSize": 132973,
         "status": 1,
         "language": "en",
         "authors": [
@@ -14,18 +14,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12002,
-        "internalName": "CanliBGKanallari",
-        "description": "Canl\u0131 BG kanallar\u0131 (seirsanduk.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/CanliBGKanallari.cs3",
-        "name": "CanliBGKanallari"
+        "version": 12003,
+        "internalName": "CanliBGKanallariBeyzo",
+        "description": "Canl\u0131 BG kanallar\u0131(Beyzo) (seirsanduk.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/CanliBGKanallariBeyzo.cs3",
+        "name": "CanliBGKanallariBeyzo"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=canlidizi14.org&sz=128",
-        "fileHash": "sha256-fe8c7b47105fed0e5c5356fe91743493d8ab2662fa95d00c1da0984480e04a55",
+        "fileHash": "sha256-22a4a47e6d9aff372089f68a73ce1f9b01eeec1bf5a60823eae2b8a7857c0f6a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132588,
+        "fileSize": 132511,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -34,18 +34,39 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12006,
-        "internalName": "CanlidiziYeniCikan",
-        "description": "canlidizi(yeni \u00e7\u0131kan) (canlidizi14.org) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/CanlidiziYeniCikan.cs3",
-        "name": "CanlidiziYeniCikan"
+        "version": 12007,
+        "internalName": "CanlidiziBeyzo",
+        "description": "canlidizi(Beyzo) (canlidizi14.org) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/CanlidiziBeyzo.cs3",
+        "name": "CanlidiziBeyzo"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=vipotv.com&sz=128",
-        "fileHash": "sha256-1a89e202e0fa3d371b6ac8a7fdfe72691c4273d2e2483d1794a89fcd02a7b872",
+        "fileHash": "sha256-118ff9787b66e7d0068474ff7487b87ba4458b4af9727b568de0ec916b58754e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132337,
+        "fileSize": 132428,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "asicomando"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12003,
+        "internalName": "CanliTvTeleonBeyzo",
+        "description": "Canl\u0131 tv(teleon)(Beyzo) (vipotv.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/CanliTvTeleonBeyzo.cs3",
+        "name": "CanliTvTeleonBeyzo"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cinehd.biz&sz=128",
+        "fileHash": "sha256-4f837b73bab78ec3a289be1263e78e69946e98ef11a4126ba41b99e1b29fdf51",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
+        "fileSize": 132693,
         "status": 1,
         "language": "en",
         "authors": [
@@ -56,38 +77,17 @@
             "TvSeries"
         ],
         "version": 12002,
-        "internalName": "CanliTvTeleon",
-        "description": "Canl\u0131 tv(teleon) (vipotv.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/CanliTvTeleon.cs3",
-        "name": "CanliTvTeleon"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=cinehd.biz&sz=128",
-        "fileHash": "sha256-c402f2b86956a980c5e2b6c1825ff7606468860c813f422f9b0a2ddebb06e43d",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132608,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "asicomando"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 12001,
-        "internalName": "CineHD",
-        "description": "CineHD (cinehd.biz) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/CineHD.cs3",
-        "name": "CineHD"
+        "internalName": "CineHDBeyzo",
+        "description": "CineHD(Beyzo) (cinehd.biz) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/CineHDBeyzo.cs3",
+        "name": "CineHDBeyzo"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
-        "fileHash": "sha256-0d6476f2af0e2a1db2fc068052a472604a7257bcd52fcde934b939567f23d36f",
+        "fileHash": "sha256-bddfb1d79ef6cd7c15d7e35c89b5fe43ae0f88829dce60f2fe8a6855b9eb3de2",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132737,
+        "fileSize": 132853,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -97,18 +97,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
-        "internalName": "FilmMakinesi",
-        "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/FilmMakinesi.cs3",
-        "name": "FilmMakinesi"
+        "version": 12002,
+        "internalName": "FilmMakinesiBeyzo",
+        "description": "FilmMakinesi(Beyzo) (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/FilmMakinesiBeyzo.cs3",
+        "name": "FilmMakinesiBeyzo"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.cafe&sz=128",
-        "fileHash": "sha256-02e6e4a81bdb4154860d50442b279e89e9d81e06be687d19f1a3857d6fef2b0f",
+        "fileHash": "sha256-3b76fb6d1a3cd81a3a56b73266cc1b86984561c0789f6944cacb294ed07837df",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132457,
+        "fileSize": 132541,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -118,18 +118,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
-        "internalName": "FilmmoduCafe",
-        "description": "filmmodu.cafe (filmmodu.cafe) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/FilmmoduCafe.cs3",
-        "name": "FilmmoduCafe"
+        "version": 12002,
+        "internalName": "FilmmoduCafeBeyzo",
+        "description": "filmmodu.cafe(Beyzo) (filmmodu.cafe) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/FilmmoduCafeBeyzo.cs3",
+        "name": "FilmmoduCafeBeyzo"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.cc&sz=128",
-        "fileHash": "sha256-f4f191615af71c4a5a8757a65ce34d95e55eecb221d7986cb1380f017334c947",
+        "fileHash": "sha256-98c8e0e4d555896d03c0f5338b18e169215bf546f07eaff7ee55e802337e12c5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132676,
+        "fileSize": 132711,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -139,18 +139,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
-        "internalName": "FilmmoduCc",
-        "description": "filmmodu.cc (filmmodu.cc) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/FilmmoduCc.cs3",
-        "name": "FilmmoduCc"
+        "version": 12002,
+        "internalName": "FilmmoduCcBeyzo",
+        "description": "filmmodu.cc(Beyzo) (filmmodu.cc) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/FilmmoduCcBeyzo.cs3",
+        "name": "FilmmoduCcBeyzo"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
-        "fileHash": "sha256-0849389182a11b84332e1cdcd187de176b8579e535e75954492d62d5db1586da",
+        "fileHash": "sha256-bac3a346c6ee84e271d599f790cf3d866e10279df0fa8952d66f027175bfbfd5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132603,
+        "fileSize": 132657,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -160,18 +160,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
-        "internalName": "FullHDFilmizlesene",
-        "description": "FullHDFilmizlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/FullHDFilmizlesene.cs3",
-        "name": "FullHDFilmizlesene"
+        "version": 12002,
+        "internalName": "FullHDFilmizleseneBeyzo",
+        "description": "FullHDFilmizlesene(Beyzo) (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/FullHDFilmizleseneBeyzo.cs3",
+        "name": "FullHDFilmizleseneBeyzo"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=gledaitv.live&sz=128",
-        "fileHash": "sha256-4ba88214a893e27d6a7c85dccd73293d5003cc3d00f8e28f102a6343422b5e03",
+        "fileHash": "sha256-cac0d9f7d302d14b328862d54d933a66842ef2b44b3e002dd05fc25f56ad056e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132777,
+        "fileSize": 132831,
         "status": 1,
         "language": "bg",
         "authors": [
@@ -182,18 +182,18 @@
             "TvSeries",
             "Live"
         ],
-        "version": 12003,
-        "internalName": "GledaiTvBg",
-        "description": "GledaiTv Bg (gledaitv.live) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/GledaiTvBg.cs3",
-        "name": "GledaiTvBg"
+        "version": 12004,
+        "internalName": "GledaiTvBgBeyzo",
+        "description": "GledaiTv Bg(Beyzo) (gledaitv.live) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/GledaiTvBgBeyzo.cs3",
+        "name": "GledaiTvBgBeyzo"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmkedisi.com&sz=128",
-        "fileHash": "sha256-4e81c0f72dccd37a240afe610280381f4245a1b2699de40b8507c49bca48844b",
+        "fileHash": "sha256-f63fc6b945672ff89f98448dd78cd031c5e84b51596e80c8c6284b05ea3e01a0",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132762,
+        "fileSize": 132885,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -203,18 +203,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12002,
-        "internalName": "Hdfilmkedisi",
-        "description": "hdfilmkedisi (hdfilmkedisi.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/Hdfilmkedisi.cs3",
-        "name": "Hdfilmkedisi"
+        "version": 12003,
+        "internalName": "HdfilmkedisiBeyzo",
+        "description": "hdfilmkedisi(Beyzo) (hdfilmkedisi.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/HdfilmkedisiBeyzo.cs3",
+        "name": "HdfilmkedisiBeyzo"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
-        "fileHash": "sha256-b0226e9e3d1737f69c2fcdeb44fa4cb455394894f8dc2fd752ec304aab2372d6",
+        "fileHash": "sha256-75c1191fdbe93c9b9d7e7ad2622992db5596adbb8bd3137139ec6f4270b91ca7",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132594,
+        "fileSize": 132701,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -223,18 +223,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12001,
-        "internalName": "SezonlukdiziCc",
-        "description": "sezonlukdizi.cc (sezonlukdizi.cc) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/SezonlukdiziCc.cs3",
-        "name": "SezonlukdiziCc"
+        "version": 12002,
+        "internalName": "SezonlukdiziCcBeyzo",
+        "description": "sezonlukdizi.cc(Beyzo) (sezonlukdizi.cc) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/SezonlukdiziCcBeyzo.cs3",
+        "name": "SezonlukdiziCcBeyzo"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=a.turkish123.pw&sz=128",
-        "fileHash": "sha256-82961f81424ccadaf617c10b1a6e12a3e854a422a1e6c624575cbd8478662a73",
+        "fileHash": "sha256-c42673d9f7a30b339684e641875b0da4a0e68d377e1ea1e057d7886d1190ebdb",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132469,
+        "fileSize": 132542,
         "status": 1,
         "language": "en",
         "authors": [
@@ -244,10 +244,10 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12003,
-        "internalName": "Turkish123",
-        "description": "Turkish123 (a.turkish123.pw) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/Turkish123.cs3",
-        "name": "Turkish123"
+        "version": 12004,
+        "internalName": "Turkish123Beyzo",
+        "description": "Turkish123(Beyzo) (a.turkish123.pw) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/Turkish123Beyzo.cs3",
+        "name": "Turkish123Beyzo"
     }
 ]
