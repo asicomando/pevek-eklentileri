@@ -20,5 +20,5 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - FullHDFilmizlesene(Beyzo) — https://www.fullhdfilmizlesene.now
 - GledaiTv Bg(Beyzo) — https://www.gledaitv.live
 - hdfilmkedisi(Beyzo) — https://hdfilmkedisi.com
-- sezonlukdizi.cc — https://sezonlukdizi.cc
+- sezonlukdizi.cc(Beyzo) — https://sezonlukdizi.cc
 - Turkish123 — https://a.turkish123.pw

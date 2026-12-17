@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "sezonlukdizicc",
-  "name": "sezonlukdizi.cc",
+  "name": "sezonlukdizi.cc(Beyzo)",
   "mainUrl": "https://sezonlukdizi.cc",
   "lang": "tr",
   "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/diziler.asp || {mainUrl}/trend || {mainUrl}/forum || {mainUrl}/rastgele/ || {mainUrl}/diziler.asp?tur=mini || {mainUrl}/diziler.asp?tur=animasyon || {mainUrl}/diziler.asp?tur=aile",
