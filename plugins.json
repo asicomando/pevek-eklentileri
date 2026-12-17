@@ -39,25 +39,5 @@
         "description": "hdfilmkedisi (hdfilmkedisi.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/Hdfilmkedisi.cs3",
         "name": "Hdfilmkedisi"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=canlidizi14.org&sz=128",
-        "fileHash": "sha256-34fb30d68ffa5493703c65fa1d208e98bbd294b539f613b590f1c58415f8b98e",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132623,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "asicomando"
-        ],
-        "tvTypes": [
-            "TvSeries"
-        ],
-        "version": 12001,
-        "internalName": "YENIFILMDIZISITESIPaket",
-        "description": "1 siteli paket: CANL\u0130 D\u0130Z\u0130",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/YENIFILMDIZISITESIPaket.cs3",
-        "name": "YENIFILMDIZISITESIPaket"
     }
 ]
