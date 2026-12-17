@@ -6,9 +6,9 @@
   "scrapers": [
     {
       "id": "canlidizi14org",
-      "name": "canlidizi(yeni çıkan)",
+      "name": "canlidizi(Beyzo)",
       "description": "canlidizi14.org — Pêvek ile üretildi",
-      "version": "12.0.6",
+      "version": "12.0.7",
       "author": "asicomando",
       "supportedTypes": [
         "tv"
@@ -27,9 +27,9 @@
     },
     {
       "id": "canlidizi14org2",
-      "name": "hdfilmkedisi",
+      "name": "hdfilmkedisi(Beyzo)",
       "description": "hdfilmkedisi.com — Pêvek ile üretildi",
-      "version": "12.0.2",
+      "version": "12.0.3",
       "author": "asicomando",
       "supportedTypes": [
         "movie",
@@ -49,9 +49,9 @@
     },
     {
       "id": "cinehd",
-      "name": "CineHD",
+      "name": "CineHD(Beyzo)",
       "description": "cinehd.biz — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "asicomando",
       "supportedTypes": [
         "movie",
@@ -71,9 +71,9 @@
     },
     {
       "id": "filmmakinesi",
-      "name": "FilmMakinesi",
+      "name": "FilmMakinesi(Beyzo)",
       "description": "filmmakinesi.to — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "asicomando",
       "supportedTypes": [
         "movie",
@@ -93,9 +93,9 @@
     },
     {
       "id": "filmmoducafe",
-      "name": "filmmodu.cafe",
+      "name": "filmmodu.cafe(Beyzo)",
       "description": "filmmodu.cafe — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "asicomando",
       "supportedTypes": [
         "movie",
@@ -115,9 +115,9 @@
     },
     {
       "id": "filmmoducc",
-      "name": "filmmodu.cc",
+      "name": "filmmodu.cc(Beyzo)",
       "description": "filmmodu.cc — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "asicomando",
       "supportedTypes": [
         "movie",
@@ -137,9 +137,9 @@
     },
     {
       "id": "fullhdfilmizlesene",
-      "name": "FullHDFilmizlesene",
+      "name": "FullHDFilmizlesene(Beyzo)",
       "description": "fullhdfilmizlesene.now — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "asicomando",
       "supportedTypes": [
         "movie",
@@ -159,9 +159,9 @@
     },
     {
       "id": "seirsanduk",
-      "name": "GledaiTv Bg",
+      "name": "GledaiTv Bg(Beyzo)",
       "description": "gledaitv.live — Pêvek ile üretildi",
-      "version": "12.0.3",
+      "version": "12.0.4",
       "author": "asicomando",
       "supportedTypes": [
         "movie",
@@ -181,9 +181,9 @@
     },
     {
       "id": "sezonlukdizicc",
-      "name": "sezonlukdizi.cc",
+      "name": "sezonlukdizi.cc(Beyzo)",
       "description": "sezonlukdizi.cc — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "asicomando",
       "supportedTypes": [
         "tv"
@@ -202,9 +202,9 @@
     },
     {
       "id": "turkish123",
-      "name": "Turkish123",
+      "name": "Turkish123(Beyzo)",
       "description": "a.turkish123.pw — Pêvek ile üretildi",
-      "version": "12.0.3",
+      "version": "12.0.4",
       "author": "asicomando",
       "supportedTypes": [
         "movie",
@@ -224,9 +224,9 @@
     },
     {
       "id": "turkish1232",
-      "name": "Canlı tv(teleon)",
+      "name": "Canlı tv(teleon)(Beyzo)",
       "description": "vipotv.com — Pêvek ile üretildi",
-      "version": "12.0.2",
+      "version": "12.0.3",
       "author": "asicomando",
       "supportedTypes": [
         "movie",
@@ -246,9 +246,9 @@
     },
     {
       "id": "vipotv",
-      "name": "Canlı BG kanalları",
+      "name": "Canlı BG kanalları(Beyzo)",
       "description": "seirsanduk.com — Pêvek ile üretildi",
-      "version": "12.0.2",
+      "version": "12.0.3",
       "author": "asicomando",
       "supportedTypes": [
         "movie",
