@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "canlidizi14org",
-  "name": "canlidizi(yeni çıkan)",
+  "name": "canlidizi(Beyzo)",
   "mainUrl": "https://www.canlidizi14.org",
   "lang": "tr",
   "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 6,
+  "version": 7,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
