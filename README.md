@@ -15,7 +15,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Canlı tv(teleon)(Beyzo) — https://vipotv.com
 - CineHD(Beyzo) — https://cinehd.biz
 - FilmMakinesi(Beyzo) — https://filmmakinesi.to
-- filmmodu.cafe — https://filmmodu.cafe
+- filmmodu.cafe(Beyzo) — https://filmmodu.cafe
 - filmmodu.cc — https://filmmodu.cc
 - FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
 - GledaiTv Bg — https://www.gledaitv.live
