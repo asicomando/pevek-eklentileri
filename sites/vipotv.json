@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "vipotv",
-  "name": "Canlı BG kanalları",
+  "name": "Canlı BG kanalları(Beyzo)",
   "mainUrl": "https://www.seirsanduk.com",
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
