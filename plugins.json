@@ -83,27 +83,6 @@
         "name": "CineHDBeyzo"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
-        "fileHash": "sha256-bddfb1d79ef6cd7c15d7e35c89b5fe43ae0f88829dce60f2fe8a6855b9eb3de2",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132853,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "asicomando"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 12002,
-        "internalName": "FilmMakinesiBeyzo",
-        "description": "FilmMakinesi(Beyzo) (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/FilmMakinesiBeyzo.cs3",
-        "name": "FilmMakinesiBeyzo"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.cafe&sz=128",
         "fileHash": "sha256-3b76fb6d1a3cd81a3a56b73266cc1b86984561c0789f6944cacb294ed07837df",
         "apiVersion": 1,
@@ -144,27 +123,6 @@
         "description": "filmmodu.cc(Beyzo) (filmmodu.cc) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/FilmmoduCcBeyzo.cs3",
         "name": "FilmmoduCcBeyzo"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
-        "fileHash": "sha256-bac3a346c6ee84e271d599f790cf3d866e10279df0fa8952d66f027175bfbfd5",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/asicomando/pevek-eklentileri",
-        "fileSize": 132657,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "asicomando"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 12002,
-        "internalName": "FullHDFilmizleseneBeyzo",
-        "description": "FullHDFilmizlesene(Beyzo) (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/asicomando/pevek-eklentileri/builds/FullHDFilmizleseneBeyzo.cs3",
-        "name": "FullHDFilmizleseneBeyzo"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=gledaitv.live&sz=128",
