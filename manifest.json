@@ -1,6 +1,6 @@
 {
   "name": "Pêvek Eklentilerim",
-  "version": "2026.12.17",
+  "version": "2026.12.18",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
   "author": "asicomando",
   "scrapers": [
@@ -70,28 +70,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "filmmakinesi",
-      "name": "FilmMakinesi(Beyzo)",
-      "description": "filmmakinesi.to — Pêvek ile üretildi",
-      "version": "12.0.2",
-      "author": "asicomando",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/filmmakinesi.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "filmmoducafe",
       "name": "filmmodu.cafe(Beyzo)",
       "description": "filmmodu.cafe — Pêvek ile üretildi",
@@ -126,28 +104,6 @@
       "filename": "providers/filmmoducc.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=filmmodu.cc&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "fullhdfilmizlesene",
-      "name": "FullHDFilmizlesene(Beyzo)",
-      "description": "fullhdfilmizlesene.now — Pêvek ile üretildi",
-      "version": "12.0.2",
-      "author": "asicomando",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/fullhdfilmizlesene.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
       "contentLanguage": [
         "tr"
       ],
